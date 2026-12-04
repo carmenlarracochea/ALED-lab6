@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>Mi primera página Web</title>
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" type="text/css" href="estilos.css"/>
 </head>
 <body>
 	
@@ -34,7 +34,10 @@
 					</article>	
 				</td>
 				<td>
-					<aside><img src="imagen2.png"/>	</aside>	
+					<aside><img src="imagen2.png"
+								onmouseout = "this.src='imagen2.png'"
+								onmouseover = "this.src='imagen1.png'"
+								onclick = "this.src='imagen3.png'"/>	</aside>	
 				</td>
 			</tr>
 			</table>
